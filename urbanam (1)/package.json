@@ -1,0 +1,13 @@
+{
+  "name": "u",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "python3 server.py",
+    "start": "python3 server.py",
+    "build": "echo 'No build step required for Python vanilla JS version'"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
